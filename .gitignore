@@ -1,5 +1,7 @@
 **target**
-**.lock**
+**.lock
+!flake.lock
+!cflisp-web/Cargo.lock
 **.vscode**
 **out**
 **pkg**

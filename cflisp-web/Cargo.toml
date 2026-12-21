@@ -9,4 +9,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 cflisp-lib = {path = "../cflisp-lib"}
-wasm-bindgen = "0.2.70"
+wasm-bindgen = "0.2.130"
